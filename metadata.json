@@ -1,0 +1,6 @@
+{
+  "name": "Same Road",
+  "description": "An interactive, cinematic story experiencing two orbs walking the same road, drifting apart, and leaving beautiful stellar traces.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
